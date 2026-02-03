@@ -317,35 +317,12 @@ Without proper load balancing, even perfectly parallelizable algorithms cannot l
 - **Scalable workloads** with balanced partitioning follow Gustafson's Law and can achieve near-linear speedup
 - **Modern HPC applications** benefit more from Gustafson's perspective, as increasing data sizes justify additional processing power
 
-## Citation
-
-If you use this code or findings in your research, please cite:
-
-```bibtex
-@misc{dagidir2025amdahl,
-  title={Empirical Validation of Amdahl's and Gustafson's Laws in Multi-Core Systems with Heterogeneous Workload Partitioning},
-  author={Dağıdır, Ata Tan and Nalbant, Meryem Nur},
-  year={2025},
-  institution={CS350 - Operating Systems},
-  month={May}
-}
-```
 
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## References
 
-1. Amdahl, G. M. (1967). Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities. *Proceedings of AFIPS Spring Joint Computer Conference*, 483-485.
-
-2. Gustafson, J. L. (1988). Reevaluating Amdahl's Law. *Communications of the ACM*, 31(5), 532-533.
-
-3. Végh, J. (2020). Amdahl's Law revisited: Generalization and amended proof. arXiv:2002.08316
-
-4. Marowka, A. (2012). On the parallel speedup of heterogeneous computing: Revisiting Amdahl's Law. *IEEE ISPA*, 47-54.
-
-## Acknowledgments
 
 This project was completed as part of CS350 - Operating Systems course. We thank our instructors and peers for their valuable feedback and support.
 
